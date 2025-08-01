@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Catalyst'25</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background-color: white;
+      font-family: Arial;
+    }
+
+    .navbar {
+      background-color: black;
+      color: white;
+      display: flex;
+      justify-content: space-around;
+      padding: 15px 0;
+      border-radius: 35px;
+      margin-bottom: 30px;
+    }
+
+    .navbar a {
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      
+    }
+
+    .navbar a.Home:hover {
+      background-color: #FFD700;
+      color: black;
+    }
+    .navbar a.Feed:hover {
+      background-color: #FFD700;
+      color: black;
+    }
+    .navbar a.Feat:hover {
+      background-color: #FFD700;
+      color: black;
+    }
+    .container {
+      display: flex;
+      gap: 20px;
+      padding-left: 350px;
+    }
+
+    .large-box {
+      background-color: #FFD700;
+      flex: 2;
+      height: 450px;
+      width: 150px;
+      border-radius: 10px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+    }
+
+    .small-boxes {
+      display: flex;
+      flex-direction: column;
+      flex: 2;
+      gap: 20px;
+    }
+
+    .small-box {
+      background-color: #FFD700;
+      height: 215px;
+      width: 215px;
+      border-radius: 10px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+     
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <a href="#" class="Home">Home</a>
+    <a href="#" class="Feat">Features</a>
+    <a href="#" class="Feed">Feedback</a>
+  </div>
+
+  <div class="container">
+    <div class="large-box">Large Task Box</div>
+    <div class="small-boxes">
+      <div class="small-box">Small Box 1</div>
+      <div class="small-box">Small Box 2</div>
+    </div>
+  </div>
+
+</body>
+</html>
